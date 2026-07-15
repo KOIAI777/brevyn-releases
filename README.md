@@ -55,6 +55,14 @@ Brevyn Official 是面向课程、作业与长期学习项目的桌面 AI 工作
 
 两个版本使用独立的 App ID、数据目录和更新源，可以同时安装。
 
+## 社区与联系
+
+- 产品使用与交流群：添加微信 `Rouget77`，备注 `GitHub` 后邀请入群。
+- Community 源码、Bug 与功能建议：[KOIAI777/brevyn Issues](https://github.com/KOIAI777/brevyn/issues)
+- Official 账号、订阅或服务问题请通过微信联系，不要在公开仓库提交账号信息、密钥或私人资料。
+
+<a href="./resources/readme/wechat-contact.jpg"><img src="./resources/readme/wechat-contact.jpg" alt="添加 Brevyn 微信 Rouget77" width="260"></a>
+
 ## 发展方向
 
 ### 正在完善
