@@ -55,6 +55,14 @@ Built-in previews cover PDF, DOCX, PPTX, XLSX, images, and common text files, in
 
 The editions use separate app IDs, data directories, and update feeds, so they can be installed side by side.
 
+## Community and Contact
+
+- Product questions and community group: add `Rouget77` on WeChat and include `GitHub` in your request.
+- Community source, bugs, and feature requests: [KOIAI777/brevyn Issues](https://github.com/KOIAI777/brevyn/issues)
+- For Official account, subscription, or hosted-service questions, contact us on WeChat. Do not post account details, credentials, or private materials in public repositories.
+
+<a href="./resources/readme/wechat-contact.jpg"><img src="./resources/readme/wechat-contact.jpg" alt="Add Brevyn on WeChat: Rouget77" width="260"></a>
+
 ## Development Direction
 
 ### Next
